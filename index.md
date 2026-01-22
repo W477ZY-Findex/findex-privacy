@@ -1,10 +1,10 @@
-# Privacy Policy for Fishpedia
+# Privacy Policy for Findex
 
 **Last updated: January 23, 2025**
 
 ## Introduction
 
-Fishpedia ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application.
+Findex ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application.
 
 ## Information We Collect
 
@@ -61,7 +61,7 @@ You can:
 
 ## Children's Privacy
 
-Fishpedia is not intended for children under 13. We do not knowingly collect personal information from children under 13.
+Findex is not intended for children under 13. We do not knowingly collect personal information from children under 13.
 
 ## Changes to This Policy
 

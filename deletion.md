@@ -10,7 +10,7 @@
   5. Confirm deletion
 
   ### Option 2: Email Request
-  Send an email to **fishpediaapp@gmail.com** with:
+  Send an email to **w477zy@gmail.com** with:
   - Subject: "Account Deletion Request"
   - The email address associated with your account
 

@@ -1,31 +1,32 @@
-# Delete Your Findex Account & Data
+# Delete Your Catchdex Account & Data
 
-  ## How to Delete Your Data
+## How to Delete Your Data
 
-  ### Option 1: In-App Deletion
-  1. Open Findex
-  2. Go to Profile
-  3. Tap Settings (gear icon)
-  4. Tap "Delete Account"
-  5. Confirm deletion
+### Option 1: In-App Deletion
+1. Open Catchdex
+2. Go to **Profile → Settings** (gear icon)
+3. Scroll down and tap **"Delete Account"**
+4. Confirm by re-authenticating (enter your password or sign in with Google)
+5. Your account and all data will be permanently deleted
 
-  ### Option 2: Email Request
-  Send an email to **w477zy@gmail.com** with:
-  - Subject: "Account Deletion Request"
-  - The email address associated with your account
+### Option 2: Email Request
 
-  We will process your request within 7 days and delete:
-  - Your account information
-  - All catch records and photos
-  - Achievement progress
-  - Any subscription data
+Send an email to **w477zy@gmail.com** with:
+- Subject: "Account Deletion Request"
+- The email address associated with your account
 
-  ## What Gets Deleted
-  - Profile information (name, email, avatar)
-  - All catch records and associated photos
-  - Location data from catches
-  - Achievement and badge progress
-  - Usage statistics
+Processing occurs within 7 days.
 
-  ## Contact
-  Questions? Email us at w477zy@gmail.com
+## What Gets Deleted
+
+- Profile information (name, email, avatar)
+- All catch records and associated photos
+- Location data from catches
+- Achievement and badge progress
+- Friends list and social interactions
+- Usage statistics
+- Any subscription data
+
+## Contact
+
+Questions? Email w477zy@gmail.com

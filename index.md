@@ -1,10 +1,10 @@
-# Privacy Policy for Fishpedia (Findex)
+# Privacy Policy for Catchdex
 
 **Last updated: February 26, 2026**
 
 ## Introduction
 
-Fishpedia ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application ("Findex").
+Catchdex ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application ("Catchdex").
 
 ## Information We Collect
 
@@ -61,7 +61,7 @@ Displays rewarded advertisements to free users in exchange for additional fish i
 Privacy policy: https://policies.google.com/privacy
 
 ### Google Play Billing
-Processes subscription payments for Findex Pro. Payment information is handled entirely by Google Play and is not accessible to us.
+Processes subscription payments for Catchdex Pro. Payment information is handled entirely by Google Play and is not accessible to us.
 
 Privacy policy: https://policies.google.com/privacy
 
@@ -116,7 +116,7 @@ You can:
 
 ## Children's Privacy
 
-Fishpedia is not intended for children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us so we can remove it.
+Catchdex is not intended for children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us so we can remove it.
 
 ## Changes to This Policy
 
